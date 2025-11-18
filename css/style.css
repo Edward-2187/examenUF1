@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("../img/840_560.jpg");
+    color: #ee0b0b;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    max-width: 500px;
+    text-align: center;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-btn {
+    padding: 10px;
+    background: #444;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option-btn:hover {
+    background: #666;
+}
+
+#message {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.correct {
+    color: #4CAF50;
+}
+
+.incorrect {
+    color: #FF5252;
+}
